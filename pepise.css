@@ -1,0 +1,182 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+IE&family=Sekuya&display=swap');
+*{padding: 0;margin: 0%;box-sizing: border-box;
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+a{text-decoration: none}
+.container{max-width: 1200px ;margin: auto;}
+.header{position: fixed;
+    background-color: #fffffff6;
+    width: 100%;
+      border-bottom: 1px solid #ccc;}
+
+.header .navpar{display: flex;
+    justify-content: space-between;
+    align-items: center;
+max-width: 1200px;margin: auto;height: 70px;}
+
+.header .navpar .logopar{width: 100px;}
+
+.header .navpar ul{list-style: none;
+    display: flex;text-transform: uppercase;
+}
+
+.header .navpar ul li a{ color: #000000;font-size: 18px;margin: 0 20px;
+font-weight: 500;transition: all 0.3s;text-decoration: none;}
+
+.header .navpar ul li a:hover{color: #ccc;font-size: 16px;}
+
+#home {background-color: #e5f3db;background-size: 100%;}
+.home-content{display:grid;
+    grid-template-columns:repeat(  2, 1fr ) ;
+min-height: 100vh; gap: 3rem;
+align-items: center;
+}
+img{width: 90%;display:block ;transition: 0.4S}
+.home-content img:hover{width: 100%;}
+
+.content-text h3{font-size: 23px;font-weight: 600;color: rgb(114, 114, 114);}
+.content-text h1{font-size: 60px;margin: 20px 0 ;color: rgb(131, 130, 130);
+line-height:1.3 ;}
+
+.content-text p{font-size: 18px;line-height: 1.5;
+
+}
+
+.content-text .btn{transition: 0.3s;display:inline-block;margin: 2rem 0;color: black;border: 3px solid rgb(131, 130, 130);background-color: rgb(131, 130, 130);padding: 9px 25px;border-radius: 30px;text-decoration: none;}
+.content-text .btn i{margin-left: 5px;}
+.content-text .btn:hover{background-color:  rgb(255, 255, 255);border: 3px solid  rgb(255, 255, 255);color: rgb(0, 0, 0);
+
+}
+#home1 .container{ max-width: 1200px ;margin: auto; }
+.row{display:flex;align-items: center;}
+
+.row img{width: 50%;}
+
+
+.row  .home1-content h2{margin: 1rem 0;font-size: xx-large;margin-top: 100px;}
+
+.row  .home1-content h3{margin: 7px 0;font-size:20px;}
+.row  .home1-content p{ max-width: 5px 0;   }
+/* menu start */
+
+#menu{  background-color:#e5f3db;padding: 6rem 0;text-align: center;;}
+.headen span{font-size: 30px;color: green;}
+.headen h2{font-size: 40px;   }
+
+/* menu end */
+.cos{display:flex;flex-direction: column;justify-content: center;align-items: center;}
+.cos a{width: 25%;margin-top: 100px;text-decoration: none;color: white;border: 3px solid green;padding: 8px;border-radius: 15px;background-color: green;text-align: center;}
+.cos img{width: 70%;}
+.cos a:hover{color:green;background-color: white;}
+
+
+/* 5. سكشن المنيو */
+#menu { background-color: #e5f3db; padding: 6rem 0; text-align: center; }
+.headen span { font-size: 30px; color: green; }
+.headen h2 { font-size: 40px; }
+
+.row2{display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 2rem;
+    gap:5rem ;
+    align-items: center;
+
+}
+
+.item{display: flex;justify-content: space-between;align-items: center;
+margin: 30px 0;border: 1px solid #ddd;padding: 25px 30px;}
+.item img{width: 30%;margin-left: -50px;}
+.item .detals{   margin-left: 20px;  }
+.item .detals h3{font-size: 20px;margin-bottom: 10px;}
+.item .detals p{ font-size: 14px;line-height: 1.6; }
+.item  .price{border-left: 1px solid #579c66;padding: 20px;margin: auto;}
+.item  .price p{font-size: 20px;font-weight: 600;color: green;}
+
+
+
+/* ---------------------------------------------------- */
+/* 6. الميديا كويري (Responsive Design) */
+/* ---------------------------------------------------- */
+
+/* للشاشات المتوسطة (تابلت / آيباد) */
+@media screen and (max-width: 992px) {
+    .home-content {
+        grid-template-columns: 1fr; /* تحويل الجريد لعمود واحد */
+        text-align: center;
+        padding-top: 100px;
+    }
+    
+    .row, .row2 {
+        grid-template-columns: 1fr; /* سكشن المنيو والجوهر يبقوا عمود واحد */
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .row img, .cos img {
+        width: 80%; /* تكبير الصور شوية لتناسب عرض الشاشة */
+    }
+
+    .item {
+        margin: 15px 0; /* تقليل المسافات */
+    }
+}
+
+/* للشاشات الصغيرة (التلفونات) */
+@media screen and (max-width: 768px) {
+    /* تنسيق الهيدر عشان الازرار تظهر */
+    .header .navpar {
+        flex-direction: column;
+        height: auto; 
+        padding: 10px 0;
+        margin-bottom: 0 ;
+    }
+
+    .header .navpar ul {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header .navpar ul li a {
+        font-size: 14px;
+        margin: 0 10px;
+    }
+    #home .container{padding-top: 10px;}
+
+    /* تنسيق سكشن المنيو (Air Force) للموبايل */
+    .row2 {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .item {
+        flex-direction: column; /* العناصر جوه الكارت فوق بعض */
+        text-align: center;
+        padding: 20px;
+    }
+
+    .item img {
+        width: 60%;
+        margin: 0 auto 15px auto; /* الغاء الـ margin السالب عشان م تخرجش بره */
+    }
+
+    .item .detals {
+        margin-left: 0;
+        margin-bottom: 15px;
+    }
+
+    .item .price {
+        border-left: none; /* الغاء الخط الجانبي */
+        border-top: 1px solid #579c66; /* تبديله بخط علوي */
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .content-text h1 {
+        font-size: 40px; /* تصغير الخطوط الكبيرة */
+    }
+}
